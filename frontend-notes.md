@@ -8,6 +8,6 @@ In this wiki we will add all the resources about frontend:
 
 E.g. How to create wizard with jquery
 * step 0: install jquery
-       * <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.2/jquery.min.js"></script>
+       * CDN Url: "https://ajax.googleapis.com/ajax/libs/jquery/1.12.2/jquery.min.js"
 * step 1: bla bla
 * step 2: bla bla
