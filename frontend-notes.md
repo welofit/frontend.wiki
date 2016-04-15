@@ -6,4 +6,8 @@ In this wiki we will add all the resources about frontend:
 - examples
 - diagrams
 
-All the information and howto must be here
+E.g. How to create wizard with jquery
+-step 0: install jquery
+    bla bla
+-step 1: bla bla
+-step 2: bla bla
